@@ -28,17 +28,17 @@ Each body's own term is kept as a local kind and mapped to one shared concept. T
 
 | Family | Shared concepts | Duration |
 |---|---|---|
-| Governance | general-assembly, council, executive-council, governing-board, bureau, technical-management-board, policy-level-committee, standards-board, oversight-committee, secretariat | standing |
-| Technical bodies | technical-committee, joint-technical-committee, subcommittee, joint-subcommittee, technical-area, project-committee, systems-committee, evaluation-group, standards-committee, workshop, study-group, working-party, question, working-group, task-group, expert-team, rapporteur-group, project-team, maintenance-team, project-group, reportership, focus-group, ad-hoc-group | standing, period-bound or time-bound, by concept |
-| Advisory and review | advisory-group, policy-advisory-panel, review-body, architecture-board, forum | standing |
+| Governance | general-assembly, council, executive-council, governing-board, bureau, technical-management-board, policy-level-committee, standards-board, oversight-committee, secretariat, board, standing-committee, steering-committee, management-group, committee, society | standing |
+| Technical bodies | technical-committee, joint-technical-committee, subcommittee, joint-subcommittee, technical-area, project-committee, systems-committee, evaluation-group, standards-committee, workshop, study-group, working-party, question, working-group, standards-working-group, domain-working-group, task-group, expert-team, rapporteur-group, project-team, maintenance-team, project-group, reportership, focus-group, ad-hoc-group, division, area | standing, period-bound or time-bound, by concept |
+| Advisory and review | advisory-group, policy-advisory-panel, review-body, architecture-board, advisory-board, forum | standing |
 | Coordination | coordination-committee, coordination-group, joint-committee, standards-coordinating-committee | standing |
 | Regional | regional-association, regional-commission, regional-group | standing |
-| Programmes | program, team, platform, consortium, project | standing or time-bound |
+| Programmes | program, team, platform, consortium, project, laboratory, office | standing or time-bound |
 | Facilities | data-centre, user-facility | standing |
 
 Standing, period-bound and time-bound are the three durations. A technical committee, a council and a consultative committee stand until dissolved. A study group, a working party and a division are reconstituted at each period. A working group, a project committee, a reportership, a focus group and a task group end with their task.
 
-Posts (chair, president, convenor, secretary, executive secretary) are `org:Post`, with a holder and a term, and not units. National bodies and members are `org:Organization` with a member role. An accredited standards developer is an `org:Organization` with an accreditation that carries a validity.
+Posts (chair, president, convenor, secretary, executive secretary) are `org:Post`, with a holder and a term, and not units. The thirteen concepts `board`, `standing-committee`, `steering-committee`, `management-group`, `committee`, `society`, `advisory-board`, `division`, `area`, `standards-working-group`, `domain-working-group`, `laboratory` and `office` were added on 2026-12-06, after the first implementation pass found them in the research files; the same addendum lists the local words that are aliases of a concept and the classes of rows that are not units at all (relaton/relaton#661, the comment after the rulings). National bodies and members are `org:Organization` with a member role. An accredited standards developer is an `org:Organization` with an accreditation that carries a validity.
 
 ## 3. Shared status, with each body's values
 
