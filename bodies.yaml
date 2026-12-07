@@ -1,0 +1,37 @@
+# The bodies this repository examines, one research file per body: the file
+# a body is named by is <name>.md, beside this declaration. The manifest of
+# a unit register (relaton/relaton, org:manifest) reads this list and counts
+# no other file here.
+bodies:
+  - 3gpp
+  - bipm
+  - bsi
+  - calconnect
+  - cen
+  - cie
+  - csa
+  - dsa
+  - elf
+  - enosema
+  - evs
+  - gb
+  - iala
+  - iec
+  - ieee
+  - ietf
+  - iho
+  - iso
+  - itu
+  - jcgm
+  - jis
+  - m3aawg
+  - mbxif
+  - nist
+  - ogc
+  - oiml
+  - pdfa
+  - plateau
+  - ribose
+  - swf
+  - un
+  - wmo
